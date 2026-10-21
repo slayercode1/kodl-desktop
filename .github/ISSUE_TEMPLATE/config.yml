@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "Aide et compte / Help and account"
+    url: https://github.com/slayercode1/kodl-desktop/blob/main/SUPPORT.md
+    about: "Installation, compte, facturation et demandes privées / Installation, account, billing and private requests."
+  - name: "Signaler une faille en privé / Report a vulnerability privately"
+    url: https://github.com/slayercode1/kodl-desktop/blob/main/SECURITY.md
+    about: "Ne publiez pas de vulnérabilité dans une issue / Do not disclose vulnerabilities in public issues."

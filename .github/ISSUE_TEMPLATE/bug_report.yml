@@ -1,0 +1,83 @@
+name: "Bug de l’app / Desktop bug"
+description: "Signaler un problème reproductible / Report a reproducible problem"
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Merci de chercher une issue existante avant de continuer.
+        Search existing issues first. Issues are public: remove secrets and private data.
+        Pour une faille / For a vulnerability: https://github.com/slayercode1/kodl-desktop/blob/main/SECURITY.md
+  - type: input
+    id: version
+    attributes:
+      label: "Version de Kodl / Kodl version"
+      placeholder: "Ex. 0.1.4"
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: "Système / Operating system"
+      options:
+        - Windows
+        - macOS
+        - Linux
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: "Version du système et architecture / OS version and architecture"
+      placeholder: "Ex. Windows 11 x64, macOS 15 Apple Silicon, Ubuntu 24.04 x64"
+    validations:
+      required: true
+  - type: dropdown
+    id: installer
+    attributes:
+      label: "Format de téléchargement / Installer format"
+      options:
+        - EXE
+        - MSI
+        - DMG
+        - AppImage
+        - DEB
+        - RPM
+        - "Autre / Other"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Étapes de reproduction / Steps to reproduce"
+      description: "Utilisez des données fictives / Use test data."
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "Résultat attendu / Expected result"
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: "Résultat observé / Actual result"
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: "Captures ou journaux expurgés / Redacted screenshots or logs"
+      description: "Facultatif. Masquez les données privées et identifiants / Optional. Remove private data and credentials."
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: "Vérification / Check"
+      options:
+        - label: "Ce signalement ne contient aucun secret ni donnée privée / This report contains no secrets or private data."
+          required: true
